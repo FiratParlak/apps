@@ -66,8 +66,10 @@ your phone; no addresses are looked up online.</p>
 <h2>Network tools</h2>
 <p>The Network tab shows details of the network your phone is connected to (IP address, gateway, DNS, signal) and can
 look for other devices on your local Wi-Fi. To do this, the app contacts addresses in your local network only and asks
-devices for their names using standard local protocols (mDNS, SSDP, NetBIOS). Ping, DNS lookup and port check contact
-only the address you enter. The device list and results are kept in memory and are not sent to us; a list leaves your
+devices for their names using standard local protocols (mDNS, SSDP, NetBIOS). Ping, DNS lookup, port check and traceroute
+contact only the address you enter and, for traceroute, the routers on the way. Whois sends the address or domain you
+enter to public internet registry servers (for example IANA, RIPE NCC or ARIN) and shows their answer. The country
+shown for a connection is looked up on your phone from a list built into the app; no address is sent anywhere for this. The device list and results are kept in memory and are not sent to us; a list leaves your
 phone only if you export it yourself. If you use Wake-on-LAN, the MAC address you enter is saved in the app's settings
 so you do not have to type it again. The app does not read the Wi-Fi network name and does not ask for location access.</p>
 
@@ -139,8 +141,10 @@ telefonunuzda yapılır; hiçbir adres internette sorgulanmaz.</p>
 <h2>Ağ araçları</h2>
 <p>Ağ sekmesi telefonunuzun bağlı olduğu ağın bilgilerini (IP adresi, ağ geçidi, DNS, sinyal) gösterir ve yerel Wi-Fi
 ağınızdaki diğer cihazları arayabilir. Bunun için uygulama yalnız yerel ağınızdaki adreslere bağlanır ve cihazlara
-adlarını standart yerel protokollerle (mDNS, SSDP, NetBIOS) sorar. Ping, DNS sorgusu ve port kontrolü yalnız sizin
-yazdığınız adrese bağlanır. Cihaz listesi ve sonuçlar bellekte tutulur, bize gönderilmez; bir liste telefonunuzdan
+adlarını standart yerel protokollerle (mDNS, SSDP, NetBIOS) sorar. Ping, DNS sorgusu, port kontrolü ve traceroute yalnız
+sizin yazdığınız adrese, traceroute ayrıca yoldaki yönlendiricilere bağlanır. Whois, yazdığınız adresi ya da alan adını
+herkese açık internet kayıt sunucularına (örneğin IANA, RIPE NCC ya da ARIN) gönderir ve yanıtlarını gösterir. Bir
+bağlantının ülkesi, uygulamanın içindeki bir listeden telefonunuzda bulunur; bunun için hiçbir adres bir yere gönderilmez. Cihaz listesi ve sonuçlar bellekte tutulur, bize gönderilmez; bir liste telefonunuzdan
 yalnız siz dışa aktarırsanız çıkar. Wake-on-LAN kullanırsanız, yazdığınız MAC adresi tekrar yazmanız gerekmesin diye
 uygulamanın ayarlarında saklanır. Uygulama Wi-Fi ağ adını okumaz ve konum izni istemez.</p>
 
