@@ -4,42 +4,86 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fırat Parlak — Apps</title>
+<meta name="description" content="Apps by Fırat Parlak: Vocadoodle, CallMoat (Arama Kalkanı), Smart Call and Package Sniffer. Store links, support and privacy policies.">
+<!-- Yeni uygulama: aşağıdaki <li class="app"> bloğunu kopyala; simge img/<ad>.png (192x192), gizlilik <ad>/privacy/index.html. -->
 <style>
-  :root { color-scheme: light dark; --ink:#1b1f2a; --muted:#5a6275; --line:#e3e6ee; --accent:#3b5bdb; --bg:#fff; }
-  @media (prefers-color-scheme: dark) { :root { --ink:#e8eaf0; --muted:#a3aabb; --line:#2c3140; --accent:#8ea2ff; --bg:#14171f; } }
-  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width:720px; margin:0 auto; padding:40px 20px 64px; }
-  h1 { font-size:1.6rem; margin:0 0 4px; }
-  .meta { color:var(--muted); margin:0 0 28px; }
-  ul { list-style:none; padding:0; margin:0; }
-  li { border-top:1px solid var(--line); padding:16px 0; }
-  li:last-child { border-bottom:1px solid var(--line); }
-  .name { font-weight:600; }
-  .desc { color:var(--muted); font-size:.95rem; }
-  a { color:var(--accent); }
+  :root { color-scheme: light dark; --ink:#1b1f2a; --muted:#5a6275; --line:#e3e6ee; --card:#f7f8fb; --accent:#3b5bdb; --bg:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e8eaf0; --muted:#a3aabb; --line:#2c3140; --card:#1b1f2a; --accent:#8ea2ff; --bg:#14171f; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 20px 64px; }
+  h1 { font-size:1.8rem; margin:0 0 6px; letter-spacing:-.01em; }
+  .meta { color:var(--muted); margin:0 0 32px; }
+  ul { list-style:none; padding:0; margin:0; display:grid; gap:14px; }
+  .app { display:flex; gap:16px; align-items:flex-start; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px; }
+  .app img { width:64px; height:64px; border-radius:15px; flex:none; }
+  .name { font-weight:700; font-size:1.08rem; margin:0; }
+  .tr { color:var(--muted); font-weight:500; }
+  .desc { color:var(--muted); font-size:.95rem; margin:2px 0 10px; }
+  .links { display:flex; flex-wrap:wrap; gap:8px; }
+  .links a { text-decoration:none; font-size:.88rem; font-weight:600; padding:5px 12px; border-radius:999px; border:1px solid var(--line); color:var(--accent); background:var(--bg); }
+  .links a.store { background:var(--accent); border-color:var(--accent); color:#fff; }
+  @media (prefers-color-scheme: dark) { .links a.store { color:#14171f; } }
+  a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  footer { color:var(--muted); font-size:.9rem; margin-top:32px; }
+  footer a { color:var(--accent); }
+  @media (max-width:480px) { .app { padding:14px; gap:12px; } .app img { width:52px; height:52px; border-radius:12px; } }
 </style>
 </head>
 <body>
 <main>
 <h1>Apps by Fırat Parlak</h1>
-<p class="meta">Privacy policies and support pages · Contact: <a href="mailto:firatparlak37@gmail.com">firatparlak37@gmail.com</a></p>
+<p class="meta">Store links, support and privacy policies · Mağaza bağlantıları, destek ve gizlilik politikaları</p>
 <ul>
-  <li>
-    <div class="name">CallMoat · Arama Kalkanı</div>
-    <div class="desc">Spam call blocker for Android</div>
-    <a href="callmoat/privacy/">Privacy policy / Gizlilik politikası</a>
+  <li class="app">
+    <img src="img/vocadoodle.png" alt="Vocadoodle icon">
+    <div>
+      <p class="name">Vocadoodle <span class="tr">· İngilizce Kelime</span></p>
+      <p class="desc">Learn English vocabulary with games, tests and a word alarm (Android, iPhone).<br>Oyunla İngilizce kelime öğren: günlük İngilizce, YDS ve YÖKDİL.</p>
+      <div class="links">
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.vocadoodle.app">Google Play</a>
+        <a class="store" href="https://apps.apple.com/app/id6848250904">App Store</a>
+        <a href="https://vocadoodle.com/">Website</a>
+        <a href="https://vocadoodle.com/gizlilik.html">Privacy / Gizlilik</a>
+      </div>
+    </div>
   </li>
-  <li>
-    <div class="name">Package Sniffer</div>
-    <div class="desc">Packet capture (PCAP) for Android</div>
-    <a href="packagesniffer/privacy/">Privacy policy / Gizlilik politikası</a>
+  <li class="app">
+    <img src="img/callmoat.png" alt="CallMoat icon">
+    <div>
+      <p class="name">CallMoat <span class="tr">· Arama Kalkanı</span></p>
+      <p class="desc">Spam call blocker for Android.<br>Android için istenmeyen arama engelleyici.</p>
+      <div class="links">
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.frtparlak.wifimanager">Google Play</a>
+        <a href="callmoat/privacy/">Privacy / Gizlilik</a>
+      </div>
+    </div>
   </li>
-  <li>
-    <div class="name">Smart Call: Spam Blocker</div>
-    <div class="desc">Spam call blocker for iPhone</div>
-    <a href="smartcall/">Support / Destek</a> · <a href="smartcall/privacy/">Privacy policy / Gizlilik politikası</a>
+  <li class="app">
+    <img src="img/smartcall.png" alt="Smart Call icon">
+    <div>
+      <p class="name">Smart Call <span class="tr">· Spam Blocker</span></p>
+      <p class="desc">Spam call blocker for iPhone.<br>iPhone için istenmeyen arama engelleyici.</p>
+      <div class="links">
+        <a class="store" href="https://apps.apple.com/app/id6849628350">App Store</a>
+        <a href="smartcall/">Support / Destek</a>
+        <a href="smartcall/privacy/">Privacy / Gizlilik</a>
+      </div>
+    </div>
+  </li>
+  <li class="app">
+    <img src="img/packagesniffer.png" alt="Package Sniffer icon">
+    <div>
+      <p class="name">Package Sniffer</p>
+      <p class="desc">Packet capture (PCAP) and network tools for Android.<br>Android için paket yakalama (PCAP) ve ağ araçları.</p>
+      <div class="links">
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.packagesniffer.frtparlak">Google Play</a>
+        <a href="packagesniffer/privacy/">Privacy / Gizlilik</a>
+      </div>
+    </div>
   </li>
 </ul>
+<footer>Contact / İletişim: <a href="mailto:firatparlak37@gmail.com">firatparlak37@gmail.com</a></footer>
 </main>
 </body>
 </html>
