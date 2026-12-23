@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Root Sniffer — Privacy Policy / Gizlilik Politikası</title>
+<style>
+  :root { color-scheme: light dark; --ink:#1b1f2a; --muted:#5a6275; --line:#e3e6ee; --accent:#2f5fd0; --bg:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e8eaf0; --muted:#a3aabb; --line:#2c3140; --accent:#8ea8ff; --bg:#11141c; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:1.7rem; line-height:1.25; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:32px 0 8px; }
+  p, li { color:var(--ink); }
+  .meta { color:var(--muted); font-size:.95rem; margin:0 0 20px; }
+  nav { display:flex; gap:12px; margin:0 0 28px; }
+  nav a { color:var(--accent); text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:4px 14px; font-size:.95rem; }
+  a { color:var(--accent); }
+  section + section { border-top:1px solid var(--line); margin-top:48px; padding-top:32px; }
+  table { width:100%; border-collapse:collapse; font-size:.95rem; margin:8px 0; }
+  th, td { text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#en">English</a><a href="#tr">Türkçe</a></nav>
+
+<section id="en" lang="en">
+<h1>Root Sniffer Privacy Policy</h1>
+<p class="meta">App: Root Sniffer: No-Root Firewall, Android package frtparlak.rootsniffer<br>
+Developer: Fırat Parlak · Contact: <a href="mailto:firatparlak37@gmail.com">firatparlak37@gmail.com</a><br>
+Effective date: December 23, 2026</p>
+
+<p>Root Sniffer is a firewall and traffic monitor for Android. It lets you block internet access for the apps you
+choose, shows which servers your apps connect to and can save packets as PCAP files that you can open in Wireshark.
+This policy explains what the app stores, what leaves your phone and the choices you have.</p>
+
+<h2>In short</h2>
+<ul>
+<li>Your rules, connection history and recordings stay on your phone. They are never sent to us; we have no servers and no user accounts.</li>
+<li>The local VPN blocks only what you choose. Allowed traffic goes to its normal destination unchanged; it is never routed through a server of ours.</li>
+<li>The app is free and shows ads from Google AdMob, only after you stop a recording. AdMob collects some device data to show ads, as described below.</li>
+</ul>
+
+<h2>Local VPN</h2>
+<p>To work without root, the app uses Android's VpnService to create a local VPN on your device. In the default mode
+only the apps you block are routed through it, and their traffic is dropped on your phone. In Advanced mode all apps are
+routed through it so that allowed traffic can also be shown and recorded; that traffic is passed on to its normal
+destination unchanged, and name lookups (DNS) are sent to your network's own DNS servers (or, if none are available,
+to public DNS servers such as Cloudflare 1.1.1.1 or Google 8.8.8.8). Encrypted (HTTPS) content is never decrypted. The
+VPN runs only while you keep the firewall turned on, and you can turn it off at any time. If you choose to, it can start
+again after your phone restarts.</p>
+
+<h2>What stays on your phone</h2>
+<p>The app keeps the following only in its own private storage on your phone:</p>
+<table>
+<tr><th>Information</th><th>Why</th><th>How long</th></tr>
+<tr><td>Your firewall rules, profiles, blocked domains, IP/port rules and settings</td><td>Applying your choices</td><td>Until you change them or uninstall the app</td></tr>
+<tr><td>Connection history (app, destination address or host name, port, protocol, time, bytes, allowed or blocked)</td><td>Showing you what your apps connect to and statistics</td><td>Up to 7 days, then deleted automatically</td></tr>
+<tr><td>Host names looked up by your apps (DNS queries)</td><td>Showing host names instead of bare IP addresses</td><td>Up to 7 days, then deleted automatically</td></tr>
+<tr><td>Connections to known trackers</td><td>Showing a tracker summary per app</td><td>Up to 7 days, then deleted automatically</td></tr>
+<tr><td>Packet capture (PCAP) files you record</td><td>Letting you open and share recordings</td><td>Until you delete them (at most 500 MB in total) or uninstall the app</td></tr>
+</table>
+<p>PCAP files and the history can contain personal data from your apps. The developer never receives any of this data.
+A file, a history export or a rule backup leaves your phone only when you share or save it yourself, and only to the
+app or place you choose. If Android backup is turned on for your device, Android may include the app's settings and
+rules in your own device backup; we cannot access that backup.</p>
+<p>Connections to known trackers are labelled using a list built into the app (from Exodus Privacy). This check runs on
+your phone; no addresses are looked up online.</p>
+
+<h2>Root capture (optional)</h2>
+<p>If your phone is rooted and you grant root access, the app can record the traffic of the whole device, or only DNS,
+one app or one port, to a PCAP file. The file is saved in the app's private storage as described above and is not sent
+anywhere.</p>
+
+<h2>Data usage</h2>
+<p>If you grant usage access, the app reads from Android how much mobile and Wi-Fi data each app has used, to show it in
+the app. This information is used only on your phone and is not sent to us.</p>
+
+<h2>Advertising</h2>
+<p>The app shows ads provided by Google AdMob. A full-screen ad may appear only after you stop a recording yourself, at
+most once every few minutes, and not during the first day after installing the app. AdMob may collect and use your
+device's advertising ID, IP address, approximate location derived from it, and app interaction data to show and measure
+ads, according to your consent choices. In regions where consent is required (such as the EEA and the UK) you are asked
+first, and you can change your choice at any time from the menu (“Ad privacy options”). See
+<a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.
+The VPN is never used to change or inspect ads.</p>
+
+<h2>Permissions</h2>
+<ul>
+<li><b>VPN (VpnService):</b> to block apps and show traffic, as described above.</li>
+<li><b>Query all packages:</b> to list installed apps so you can set a rule for each one. The list is used only on your phone.</li>
+<li><b>Usage access (optional):</b> to show each app's data usage, as described above.</li>
+<li><b>Notifications and foreground service:</b> to show that the firewall or a recording is running, and to tell you about blocked attempts or newly installed apps if you turn this on.</li>
+<li><b>Start at boot:</b> to turn the firewall back on after a restart, if you choose this.</li>
+<li><b>Internet and network state:</b> to pass allowed traffic on and to load ads.</li>
+<li><b>Advertising ID:</b> used by Google AdMob as described above.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 13.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published on this page with a new effective date.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:firatparlak37@gmail.com">firatparlak37@gmail.com</a></p>
+</section>
+
+<section id="tr" lang="tr">
+<h1>Root Sniffer Gizlilik Politikası</h1>
+<p class="meta">Uygulama: Root Sniffer: No-Root Firewall, Android paketi frtparlak.rootsniffer<br>
+Geliştirici: Fırat Parlak · İletişim: <a href="mailto:firatparlak37@gmail.com">firatparlak37@gmail.com</a><br>
+Yürürlük tarihi: 23 Aralık 2026</p>
+
+<p>Root Sniffer, Android için bir güvenlik duvarı ve trafik izleme uygulamasıdır. Seçtiğiniz uygulamaların internet
+erişimini engellemenizi sağlar, uygulamalarınızın hangi sunuculara bağlandığını gösterir ve paketleri Wireshark ile
+açabileceğiniz PCAP dosyalarına kaydedebilir. Bu politika, uygulamanın neyi sakladığını, telefonunuzdan neyin çıktığını
+ve hangi seçeneklere sahip olduğunuzu açıklar.</p>
+
+<h2>Kısaca</h2>
+<ul>
+<li>Kurallarınız, bağlantı geçmişiniz ve kayıtlarınız telefonunuzda kalır. Bize hiçbir zaman gönderilmez; sunucumuz ve kullanıcı hesabımız yoktur.</li>
+<li>Yerel VPN yalnız sizin seçtiklerinizi engeller. İzin verilen trafik değiştirilmeden normal hedefine gider; asla bize ait bir sunucudan geçirilmez.</li>
+<li>Uygulama ücretsizdir ve yalnız siz bir kaydı durdurduktan sonra Google AdMob reklamı gösterir. AdMob, reklam göstermek için aşağıda anlatılan bazı cihaz verilerini toplar.</li>
+</ul>
+
+<h2>Yerel VPN</h2>
+<p>Root gerektirmeden çalışmak için uygulama, Android'in VpnService özelliğiyle cihazınızda yerel bir VPN kurar.
+Varsayılan modda bu VPN'den yalnız engellediğiniz uygulamalar geçer ve trafikleri telefonunuzda durdurulur. Gelişmiş
+modda izin verilen trafiğin de gösterilip kaydedilebilmesi için tüm uygulamalar VPN'den geçer; bu trafik değiştirilmeden
+normal hedefine iletilir, alan adı sorguları (DNS) ağınızın kendi DNS sunucularına (yoksa Cloudflare 1.1.1.1 ya da
+Google 8.8.8.8 gibi herkese açık DNS sunucularına) gönderilir. Şifreli (HTTPS) içeriğin şifresi asla çözülmez. VPN yalnız
+siz güvenlik duvarını açık tuttuğunuz sürece çalışır ve istediğiniz zaman kapatabilirsiniz. İsterseniz telefon yeniden
+başladıktan sonra kendiliğinden yeniden açılabilir.</p>
+
+<h2>Telefonunuzda kalanlar</h2>
+<p>Uygulama aşağıdakileri yalnız telefonunuzdaki kendi özel depolama alanında saklar:</p>
+<table>
+<tr><th>Bilgi</th><th>Neden</th><th>Ne kadar süre</th></tr>
+<tr><td>Güvenlik duvarı kurallarınız, profilleriniz, engellenen alan adları, IP/port kuralları ve ayarlarınız</td><td>Seçimlerinizi uygulamak</td><td>Siz değiştirene ya da uygulamayı kaldırana kadar</td></tr>
+<tr><td>Bağlantı geçmişi (uygulama, hedef adres ya da alan adı, port, protokol, zaman, veri miktarı, izin verildi ya da engellendi)</td><td>Uygulamalarınızın nereye bağlandığını ve istatistikleri göstermek</td><td>En çok 7 gün, sonra kendiliğinden silinir</td></tr>
+<tr><td>Uygulamalarınızın sorguladığı alan adları (DNS sorguları)</td><td>IP adresi yerine alan adını gösterebilmek</td><td>En çok 7 gün, sonra kendiliğinden silinir</td></tr>
+<tr><td>Bilinen izleyicilere giden bağlantılar</td><td>Uygulama başına izleyici özetini göstermek</td><td>En çok 7 gün, sonra kendiliğinden silinir</td></tr>
+<tr><td>Kaydettiğiniz paket yakalama (PCAP) dosyaları</td><td>Kayıtları açıp paylaşabilmeniz</td><td>Siz silene (toplam en çok 500 MB) ya da uygulamayı kaldırana kadar</td></tr>
+</table>
+<p>PCAP dosyaları ve geçmiş, uygulamalarınıza ait kişisel veri içerebilir. Bu verilerin hiçbiri geliştiriciye ulaşmaz.
+Bir dosya, geçmiş dışa aktarımı ya da kural yedeği telefonunuzdan yalnız siz paylaştığınızda ya da kaydettiğinizde ve
+yalnız seçtiğiniz uygulamaya ya da yere çıkar. Cihazınızda Android yedeklemesi açıksa Android, uygulamanın ayarlarını ve
+kurallarını kendi cihaz yedeğinize ekleyebilir; bu yedeğe biz erişemeyiz.</p>
+<p>Bilinen izleyicilere giden bağlantılar, uygulamanın içindeki bir listeyle (Exodus Privacy) etiketlenir. Bu kontrol
+telefonunuzda yapılır; hiçbir adres internette sorgulanmaz.</p>
+
+<h2>Root ile yakalama (isteğe bağlı)</h2>
+<p>Telefonunuz root'luysa ve root izni verirseniz uygulama tüm cihazın ya da yalnız DNS'in, tek bir uygulamanın veya tek
+bir portun trafiğini PCAP dosyasına kaydedebilir. Dosya yukarıda anlatıldığı gibi uygulamanın özel depolama alanına
+kaydedilir ve hiçbir yere gönderilmez.</p>
+
+<h2>Veri kullanımı</h2>
+<p>Kullanım erişimi izni verirseniz uygulama, her uygulamanın ne kadar mobil veri ve Wi-Fi kullandığını Android'den
+okuyup uygulamada gösterir. Bu bilgi yalnız telefonunuzda kullanılır, bize gönderilmez.</p>
+
+<h2>Reklamlar</h2>
+<p>Uygulama Google AdMob reklamları gösterir. Tam ekran reklam yalnız siz bir kaydı kendiniz durdurduktan sonra, en fazla
+birkaç dakikada bir çıkabilir; uygulamayı kurduktan sonraki ilk gün hiç çıkmaz. AdMob, izin tercihlerinize göre
+reklamları göstermek ve ölçmek için cihazınızın reklam kimliğini, IP adresinizi, bundan çıkarılan yaklaşık konumu ve
+uygulama etkileşim verilerini toplayıp kullanabilir. İzin gereken bölgelerde (AB ve İngiltere gibi) önce size sorulur;
+tercihinizi istediğiniz zaman menüden (“Reklam gizlilik seçenekleri”) değiştirebilirsiniz. Ayrıntı:
+<a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullanır</a>.
+VPN, reklamları değiştirmek ya da incelemek için asla kullanılmaz.</p>
+
+<h2>İzinler</h2>
+<ul>
+<li><b>VPN (VpnService):</b> yukarıda anlatıldığı gibi uygulamaları engellemek ve trafiği göstermek için.</li>
+<li><b>Tüm paketleri sorgulama:</b> her uygulama için kural koyabilmeniz amacıyla yüklü uygulamaları listelemek. Liste yalnız telefonunuzda kullanılır.</li>
+<li><b>Kullanım erişimi (isteğe bağlı):</b> yukarıda anlatıldığı gibi uygulamaların veri kullanımını göstermek için.</li>
+<li><b>Bildirimler ve ön plan hizmeti:</b> güvenlik duvarının ya da kaydın çalıştığını göstermek ve isterseniz engellenen denemeleri ya da yeni yüklenen uygulamaları bildirmek için.</li>
+<li><b>Açılışta başlatma:</b> isterseniz telefon yeniden başladıktan sonra güvenlik duvarını yeniden açmak için.</li>
+<li><b>İnternet ve ağ durumu:</b> izin verilen trafiği iletmek ve reklam yüklemek için.</li>
+<li><b>Reklam kimliği:</b> yukarıda anlatıldığı gibi Google AdMob tarafından kullanılır.</li>
+</ul>
+
+<h2>Çocuklar</h2>
+<p>Uygulama 13 yaş altındaki çocuklara yönelik değildir.</p>
+
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse yeni hali, yeni yürürlük tarihiyle bu sayfada yayınlanır.</p>
+
+<h2>İletişim</h2>
+<p><a href="mailto:firatparlak37@gmail.com">firatparlak37@gmail.com</a></p>
+</section>
+</main>
+</body>
+</html>
